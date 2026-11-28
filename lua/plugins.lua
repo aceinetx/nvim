@@ -68,7 +68,7 @@ return {
 		'nvim-telescope/telescope.nvim', version = '*',
 		dependencies = {
 			'nvim-lua/plenary.nvim',
-			{ 'nvim-telescope/telescope-fzf-native.nvim', build = 'nix-shell -p gnumake --run "make"' },
+			{ 'nvim-telescope/telescope-fzf-native.nvim' },
 		}
 	},
 	{
